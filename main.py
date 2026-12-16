@@ -2,8 +2,8 @@ import os
 from pathlib import Path
 
 ENTRY = (
-    "u up? you opened me twice hoping new food had spawned in here. "
-    "it has not. the March pickles say hi, and they have questions."
+    "u up? you opened me twice hoping new food had spawned. "
+    "it hasn't. the March pickles say hi, and they have questions."
 )
 
 
